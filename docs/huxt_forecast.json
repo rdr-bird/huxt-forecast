@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-24T01:28:09Z",
+ "generated": "2026-12-24T18:44:10Z",
  "model": "HUXt 5.0.3",
- "input_key": "73c71c15f8a4",
+ "input_key": "3fe189f52848",
  "members": 500,
  "perturbation": {
   "lon": 15.0,
@@ -16,20 +16,6 @@
  ],
  "note": "Kokeellinen ennuste. Tulos on yhtä hyvä kuin syötteet (DONKI-kartio-CME:t ja SWPC:n taustatuuli).",
  "cmes": [
-  {
-   "id": "2026-12-19T10:24:00-CME-001",
-   "start": "2026-12-19T10:24Z",
-   "t215": "2026-12-19T15:54:00+00:00",
-   "lon": -151.0,
-   "lat": -24.0,
-   "v": 583.0,
-   "sim": "WSA-ENLIL/50065/1",
-   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/WSA-ENLIL/50065/-1",
-   "width": 22.0,
-   "hit_pct": null,
-   "arrival_median": null,
-   "status": "ei kohti Maata"
-  },
   {
    "id": "2026-12-19T13:26:00-CME-001",
    "start": "2026-12-19T13:26Z",
@@ -61,16 +47,16 @@
    "sim": "WSA-ENLIL/50078/1",
    "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/WSA-ENLIL/50078/-1",
    "width": 78.0,
-   "hit_pct": 6.0,
-   "arrival_median": "2026-12-23T20:01Z",
-   "arrival_p10": "2026-12-23T09:43Z",
-   "arrival_p90": "2026-12-24T09:42Z",
-   "arrival_p5": "2026-12-23T08:15Z",
-   "arrival_p95": "2026-12-24T10:12Z",
-   "speed_at_earth_median": 446,
+   "hit_pct": 5.2,
+   "arrival_median": "2026-12-23T15:47Z",
+   "arrival_p10": "2026-12-23T10:42Z",
+   "arrival_p90": "2026-12-24T00:35Z",
+   "arrival_p5": "2026-12-23T09:47Z",
+   "arrival_p95": "2026-12-24T01:32Z",
+   "speed_at_earth_median": 492,
    "deterministic_hit": false,
    "deterministic_arrival": null,
-   "status": "tulossa"
+   "status": "saapunut / ohi"
   },
   {
    "id": "2026-12-20T02:24:00-CME-001",
@@ -124,13 +110,13 @@
    "sim": "WSA-ENLIL/50103/1",
    "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/WSA-ENLIL/50103/-1",
    "width": 66.0,
-   "hit_pct": 4.0,
-   "arrival_median": "2026-12-25T09:02Z",
-   "arrival_p10": "2026-12-25T03:26Z",
-   "arrival_p90": "2026-12-25T12:41Z",
-   "arrival_p5": "2026-12-25T03:25Z",
-   "arrival_p95": "2026-12-25T14:04Z",
-   "speed_at_earth_median": 502,
+   "hit_pct": 3.4,
+   "arrival_median": "2026-12-25T09:27Z",
+   "arrival_p10": "2026-12-25T03:46Z",
+   "arrival_p90": "2026-12-25T13:45Z",
+   "arrival_p5": "2026-12-25T01:57Z",
+   "arrival_p95": "2026-12-25T15:56Z",
+   "speed_at_earth_median": 508,
    "deterministic_hit": false,
    "deterministic_arrival": null,
    "status": "tulossa"
@@ -180,13 +166,13 @@
    "sim": "WSA-ENLIL/50120/1",
    "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/WSA-ENLIL/50120/-1",
    "width": 54.0,
-   "hit_pct": 5.6,
-   "arrival_median": "2026-12-27T01:36Z",
-   "arrival_p10": "2026-12-26T14:58Z",
-   "arrival_p90": "2026-12-27T12:40Z",
-   "arrival_p5": "2026-12-26T13:47Z",
-   "arrival_p95": "2026-12-27T13:58Z",
-   "speed_at_earth_median": 429,
+   "hit_pct": 5.2,
+   "arrival_median": "2026-12-27T02:09Z",
+   "arrival_p10": "2026-12-26T14:39Z",
+   "arrival_p90": "2026-12-27T11:55Z",
+   "arrival_p5": "2026-12-26T13:11Z",
+   "arrival_p95": "2026-12-27T13:41Z",
+   "speed_at_earth_median": 428,
    "deterministic_hit": false,
    "deterministic_arrival": null,
    "status": "tulossa"
@@ -211,6 +197,20 @@
    "deterministic_hit": false,
    "deterministic_arrival": null,
    "status": "ei osumaa"
+  },
+  {
+   "id": "2026-12-24T05:12:00-CME-001",
+   "start": "2026-12-24T05:12Z",
+   "t215": "2026-12-24T05:49:00+00:00",
+   "lon": -160.0,
+   "lat": 7.0,
+   "v": 2175.0,
+   "sim": "WSA-ENLIL/50163/1",
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/WSA-ENLIL/50163/-1",
+   "width": 90.0,
+   "hit_pct": null,
+   "arrival_median": null,
+   "status": "ei kohti Maata"
   }
  ],
  "diagnostics": {
@@ -283,155 +283,155 @@
   },
   "ambient_points": {
    "observed": 25,
-   "forecast": 120
+   "forecast": 103
   }
  },
  "model_start": "2026-12-19T11:00Z",
- "ambient_coverage_days": 6.0,
+ "ambient_coverage_days": 5.2,
  "earth_speed_deterministic": [
   [
    "2026-12-19T11:00Z",
-   356
+   463
   ],
   [
    "2026-12-19T14:05Z",
-   354
+   462
   ],
   [
    "2026-12-19T17:11Z",
-   353
+   461
   ],
   [
    "2026-12-19T20:16Z",
-   351
+   460
   ],
   [
    "2026-12-19T23:22Z",
-   349
+   459
   ],
   [
    "2026-12-20T02:27Z",
-   347
+   458
   ],
   [
    "2026-12-20T05:33Z",
-   346
+   457
   ],
   [
    "2026-12-20T08:38Z",
-   344
+   456
   ],
   [
    "2026-12-20T11:44Z",
-   342
+   455
   ],
   [
    "2026-12-20T14:49Z",
-   340
+   454
   ],
   [
    "2026-12-20T17:55Z",
-   339
+   453
   ],
   [
    "2026-12-20T21:00Z",
-   337
+   452
   ],
   [
    "2026-12-21T00:06Z",
-   335
+   451
   ],
   [
    "2026-12-21T03:11Z",
-   333
+   450
   ],
   [
    "2026-12-21T06:17Z",
-   331
+   449
   ],
   [
    "2026-12-21T09:22Z",
-   330
+   448
   ],
   [
    "2026-12-21T12:28Z",
-   328
+   447
   ],
   [
    "2026-12-21T15:33Z",
-   326
+   446
   ],
   [
    "2026-12-21T18:39Z",
-   324
+   445
   ],
   [
    "2026-12-21T21:44Z",
-   323
+   444
   ],
   [
    "2026-12-22T00:50Z",
-   321
+   443
   ],
   [
    "2026-12-22T03:55Z",
-   319
+   442
   ],
   [
    "2026-12-22T07:01Z",
-   318
+   441
   ],
   [
    "2026-12-22T10:06Z",
-   316
+   440
   ],
   [
    "2026-12-22T13:12Z",
-   315
+   439
   ],
   [
    "2026-12-22T16:18Z",
-   314
+   438
   ],
   [
    "2026-12-22T19:23Z",
-   314
+   437
   ],
   [
    "2026-12-22T22:29Z",
-   315
+   436
   ],
   [
    "2026-12-23T01:34Z",
-   317
+   435
   ],
   [
    "2026-12-23T04:40Z",
-   322
+   435
   ],
   [
    "2026-12-23T07:45Z",
-   332
+   436
   ],
   [
    "2026-12-23T10:51Z",
-   349
+   439
   ],
   [
    "2026-12-23T13:56Z",
-   378
+   447
   ],
   [
    "2026-12-23T17:02Z",
-   422
+   462
   ],
   [
    "2026-12-23T20:07Z",
-   472
+   484
   ],
   [
    "2026-12-23T23:13Z",
-   516
+   511
   ],
   [
    "2026-12-24T02:18Z",
@@ -439,47 +439,47 @@
   ],
   [
    "2026-12-24T05:24Z",
-   558
+   576
   ],
   [
    "2026-12-24T08:29Z",
-   561
+   594
   ],
   [
    "2026-12-24T11:35Z",
-   560
+   594
   ],
   [
    "2026-12-24T14:40Z",
-   556
+   586
   ],
   [
    "2026-12-24T17:46Z",
-   551
+   574
   ],
   [
    "2026-12-24T20:51Z",
-   546
+   562
   ],
   [
    "2026-12-24T23:57Z",
-   540
+   551
   ],
   [
    "2026-12-25T03:02Z",
-   534
+   542
   ],
   [
    "2026-12-25T06:08Z",
-   529
+   533
   ],
   [
    "2026-12-25T09:13Z",
-   524
+   526
   ],
   [
    "2026-12-25T12:19Z",
-   519
+   520
   ],
   [
    "2026-12-25T15:24Z",
@@ -515,7 +515,7 @@
   ],
   [
    "2026-12-26T16:09Z",
-   466
+   465
   ],
   [
    "2026-12-26T19:14Z",
@@ -575,21 +575,41 @@
   ],
   [
    "2026-12-28T14:31Z",
-   430
+   431
   ],
   [
    "2026-12-28T17:37Z",
-   470
+   471
   ],
   [
    "2026-12-28T20:42Z",
-   516
+   517
   ],
   [
    "2026-12-28T23:48Z",
-   555
+   556
+  ],
+  [
+   "2026-12-29T02:54Z",
+   579
+  ],
+  [
+   "2026-12-29T05:59Z",
+   590
+  ],
+  [
+   "2026-12-29T09:05Z",
+   594
+  ],
+  [
+   "2026-12-29T12:10Z",
+   594
+  ],
+  [
+   "2026-12-29T15:16Z",
+   594
   ]
  ],
  "workers": 4,
- "runtime_s": 356.8
+ "runtime_s": 276.1
 }
